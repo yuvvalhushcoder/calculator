@@ -2,6 +2,10 @@
 
 A two-input calculator built with HTML and plain JavaScript. Select addition, subtraction, multiplication or division, then calculate the result.
 
+[Open live demo](https://yuvvalhushcoder.github.io/calculator/)
+
+![calculator in the browser](https://github.com/user-attachments/assets/fa0c0494-f240-49f0-82b8-81a1037307d6)
+
 ## Try it
 
 Open [index.html](index.html) locally in a browser. No dependencies are needed.
