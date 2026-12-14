@@ -4,7 +4,7 @@ A two-input calculator built with HTML and plain JavaScript. Select addition, su
 
 [Open live demo](https://yuvvalhushcoder.github.io/calculator/)
 
-![calculator in the browser](https://github.com/user-attachments/assets/fa0c0494-f240-49f0-82b8-81a1037307d6)
+![calculator in the browser](https://github.com/user-attachments/assets/2777fec5-6acd-47d8-a61a-6e01309a76f6)
 
 ## Try it
 
